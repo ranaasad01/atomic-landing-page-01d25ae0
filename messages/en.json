@@ -1,0 +1,223 @@
+{
+  "nav": {
+    "items": [
+      "Home",
+      "Features",
+      "How It Works",
+      "Pricing",
+      "FAQ"
+    ],
+    "home": "Home",
+    "features": "Features",
+    "how_it_works": "How it works",
+    "pricing": "Pricing",
+    "faq": "Faq"
+  },
+  "cta": {
+    "primary": "Get Started"
+  },
+  "footer": {
+    "tagline": "Launch your SaaS faster, together.",
+    "rights": "All rights reserved.",
+    "columns": {
+      "product": "Product",
+      "support": "Support",
+      "company": "Company"
+    },
+    "links": {
+      "features": "Features",
+      "how_it_works": "How it works",
+      "pricing": "Pricing",
+      "faq": "Faq",
+      "contact": "Contact",
+      "status": "Status",
+      "stories": "Stories",
+      "about": "About",
+      "careers": "Careers"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "New: AI workflow builder",
+      "title": "Launch your SaaS faster, together",
+      "subtitle": "Launchly gives product teams the dashboard, billing, and automation tools they need to ship, measure, and grow without stitching together a dozen services.",
+      "primaryCta": "Sign up free",
+      "secondaryCta": "Learn more",
+      "mockupTitle": "Launchly dashboard",
+      "mockupSubtitle": "Live overview, updated in real time",
+      "stats": [
+        {
+          "value": "$48,200",
+          "label": "Monthly recurring revenue"
+        },
+        {
+          "value": "12,400",
+          "label": "Active teams"
+        },
+        {
+          "value": "3.8%",
+          "label": "Avg. conversion lift"
+        }
+      ]
+    },
+    "features": {
+      "eyebrow": "Features",
+      "title": "Everything your team needs to launch",
+      "subtitle": "One workspace that replaces your analytics tool, security review, page builder, and integration backlog.",
+      "items": [
+        {
+          "title": "Real-time analytics",
+          "description": "Track usage, revenue, and churn on one live dashboard with no SQL required."
+        },
+        {
+          "title": "Enterprise-grade security",
+          "description": "SOC 2-ready infrastructure with SSO, audit logs, and role-based access out of the box."
+        },
+        {
+          "title": "Drag-and-drop builder",
+          "description": "Design onboarding flows and marketing pages without waiting on engineering."
+        },
+        {
+          "title": "One-click integrations",
+          "description": "Connect Stripe, Slack, and dozens of other tools in seconds, no custom code needed."
+        },
+        {
+          "title": "Automated workflows",
+          "description": "Trigger emails, upgrades, and alerts automatically based on how customers actually use your product."
+        },
+        {
+          "title": "Hours back every week",
+          "description": "Replace manual reporting and spreadsheet wrangling with dashboards that update themselves."
+        }
+      ]
+    },
+    "how": {
+      "eyebrow": "How it works",
+      "title": "From signup to launch in three steps",
+      "subtitle": "No lengthy onboarding calls. Most teams are live inside their first afternoon.",
+      "steps": [
+        {
+          "title": "Create your workspace",
+          "description": "Sign up, invite your team, and pick a starting template that matches your product."
+        },
+        {
+          "title": "Configure your stack",
+          "description": "Connect billing, auth, and the tools you already use. Launchly wires up the rest."
+        },
+        {
+          "title": "Launch and grow",
+          "description": "Ship your first flow, watch activation metrics roll in, and iterate with confidence."
+        }
+      ]
+    },
+    "testimonials": {
+      "eyebrow": "Customer stories",
+      "title": "Teams ship faster with Launchly",
+      "subtitle": "Product and growth leads use Launchly to cut weeks off every release cycle.",
+      "items": [
+        {
+          "quote": "We replaced four tools with Launchly and cut our time to launch new features in half.",
+          "name": "Priya Nair",
+          "role": "Founder, Flowdesk"
+        },
+        {
+          "quote": "The automated workflows alone paid for the subscription in the first month.",
+          "name": "Marco Ellis",
+          "role": "Head of Product, Ridge"
+        },
+        {
+          "quote": "Our team finally has one dashboard everyone trusts instead of five spreadsheets.",
+          "name": "Sana Khalid",
+          "role": "VP Marketing, Northline"
+        }
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Simple plans that grow with you",
+      "subtitle": "Start free, upgrade when your team needs more seats and automation.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "/month",
+          "description": "For solo builders testing an idea.",
+          "features": [
+            "1 workspace",
+            "Up to 3 team members",
+            "Core analytics dashboard",
+            "Community support"
+          ],
+          "ctaLabel": "Start for free"
+        },
+        {
+          "name": "Pro",
+          "price": "$29",
+          "period": "/month",
+          "description": "For growing teams ready to automate.",
+          "features": [
+            "Unlimited workspaces",
+            "Up to 20 team members",
+            "Automated workflows",
+            "Priority email support",
+            "Custom integrations"
+          ],
+          "ctaLabel": "Start free trial",
+          "badge": "Most popular",
+          "highlighted": true
+        },
+        {
+          "name": "Team",
+          "price": "$79",
+          "period": "/month",
+          "description": "For organizations that need control at scale.",
+          "features": [
+            "Everything in Pro",
+            "Unlimited team members",
+            "SSO and audit logs",
+            "Dedicated onboarding",
+            "99.9% uptime SLA"
+          ],
+          "ctaLabel": "Talk to sales"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Frequently asked questions",
+      "subtitle": "Everything you need to know before you get started.",
+      "items": [
+        {
+          "question": "Do I need a credit card to start?",
+          "answer": "No. The Free plan never requires a credit card, and Pro comes with a 14-day trial you can cancel anytime before billing starts."
+        },
+        {
+          "question": "Can I switch plans later?",
+          "answer": "Yes. You can upgrade, downgrade, or cancel directly from your account settings at any time, and changes apply immediately."
+        },
+        {
+          "question": "Does Launchly integrate with my existing tools?",
+          "answer": "Launchly connects natively with Stripe, Slack, and dozens of other popular tools, plus a public API for anything custom."
+        },
+        {
+          "question": "Is my data secure?",
+          "answer": "All data is encrypted in transit and at rest, and our infrastructure is built around SOC 2-ready controls and role-based access."
+        },
+        {
+          "question": "What kind of support is included?",
+          "answer": "Free includes community support, Pro adds priority email support, and Team includes a dedicated onboarding specialist."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Get early access to what we ship next",
+      "subtitle": "Join the list for product updates, new templates, and launch tips, delivered a few times a month.",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "you@company.com",
+      "submitLabel": "Get early access",
+      "successMessage": "You're on the list. Check your inbox to confirm.",
+      "invalidEmailMessage": "Please enter a valid email address.",
+      "disclaimer": "No credit card required. Cancel anytime."
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "features": "Características",
+    "how_it_works": "Cómo funciona",
+    "pricing": "Precios",
+    "faq": "Preguntas frecuentes",
+    "items": [
+      "Home",
+      "Features",
+      "How It Works",
+      "Pricing",
+      "FAQ"
+    ]
+  },
+  "cta": {
+    "primary": "Comenzar"
+  },
+  "footer": {
+    "tagline": "Lanza tu SaaS más rápido, juntos.",
+    "rights": "Todos los derechos reservados.",
+    "columns": {
+      "product": "Producto",
+      "support": "Soporte",
+      "company": "Empresa"
+    },
+    "links": {
+      "features": "Características",
+      "how_it_works": "Cómo funciona",
+      "pricing": "Precios",
+      "faq": "Preguntas frecuentes",
+      "contact": "Contacto",
+      "status": "Estado",
+      "stories": "Historias",
+      "about": "Acerca de",
+      "careers": "Carreras"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Nuevo: Constructor de flujos de trabajo con IA",
+      "title": "Lanza tu SaaS más rápido, juntos",
+      "subtitle": "Launchly proporciona a los equipos de producto el panel, facturación y herramientas de automatización que necesitan para lanzar, medir y crecer sin integrar una docena de servicios.",
+      "primaryCta": "Regístrate gratis",
+      "secondaryCta": "Más información",
+      "mockupTitle": "Panel de Launchly",
+      "mockupSubtitle": "Descripción general en vivo, actualizada en tiempo real",
+      "stats": [
+        {
+          "value": "$48,200",
+          "label": "Monthly recurring revenue"
+        },
+        {
+          "value": "12,400",
+          "label": "Active teams"
+        },
+        {
+          "value": "3.8%",
+          "label": "Avg. conversion lift"
+        }
+      ]
+    },
+    "features": {
+      "eyebrow": "Características",
+      "title": "Todo lo que tu equipo necesita para lanzar",
+      "subtitle": "Un espacio de trabajo que reemplaza tu herramienta de análisis, revisión de seguridad, constructor de páginas y cartera de integraciones.",
+      "items": [
+        {
+          "title": "Real-time analytics",
+          "description": "Track usage, revenue, and churn on one live dashboard with no SQL required."
+        },
+        {
+          "title": "Enterprise-grade security",
+          "description": "SOC 2-ready infrastructure with SSO, audit logs, and role-based access out of the box."
+        },
+        {
+          "title": "Drag-and-drop builder",
+          "description": "Design onboarding flows and marketing pages without waiting on engineering."
+        },
+        {
+          "title": "One-click integrations",
+          "description": "Connect Stripe, Slack, and dozens of other tools in seconds, no custom code needed."
+        },
+        {
+          "title": "Automated workflows",
+          "description": "Trigger emails, upgrades, and alerts automatically based on how customers actually use your product."
+        },
+        {
+          "title": "Hours back every week",
+          "description": "Replace manual reporting and spreadsheet wrangling with dashboards that update themselves."
+        }
+      ]
+    },
+    "how": {
+      "eyebrow": "Cómo funciona",
+      "title": "De registro a lanzamiento en tres pasos",
+      "subtitle": "Sin llamadas de incorporación largas. La mayoría de los equipos están en vivo dentro de su primera tarde.",
+      "steps": [
+        {
+          "title": "Create your workspace",
+          "description": "Sign up, invite your team, and pick a starting template that matches your product."
+        },
+        {
+          "title": "Configure your stack",
+          "description": "Connect billing, auth, and the tools you already use. Launchly wires up the rest."
+        },
+        {
+          "title": "Launch and grow",
+          "description": "Ship your first flow, watch activation metrics roll in, and iterate with confidence."
+        }
+      ]
+    },
+    "testimonials": {
+      "eyebrow": "Historias de clientes",
+      "title": "Los equipos lanzan más rápido con Launchly",
+      "subtitle": "Los líderes de producto y crecimiento usan Launchly para reducir semanas de cada ciclo de lanzamiento.",
+      "items": [
+        {
+          "quote": "We replaced four tools with Launchly and cut our time to launch new features in half.",
+          "name": "Priya Nair",
+          "role": "Founder, Flowdesk"
+        },
+        {
+          "quote": "The automated workflows alone paid for the subscription in the first month.",
+          "name": "Marco Ellis",
+          "role": "Head of Product, Ridge"
+        },
+        {
+          "quote": "Our team finally has one dashboard everyone trusts instead of five spreadsheets.",
+          "name": "Sana Khalid",
+          "role": "VP Marketing, Northline"
+        }
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Precios",
+      "title": "Planes simples que crecen contigo",
+      "subtitle": "Comienza gratis, actualiza cuando tu equipo necesite más asientos y automatización.",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "/month",
+          "description": "For solo builders testing an idea.",
+          "features": [
+            "1 workspace",
+            "Up to 3 team members",
+            "Core analytics dashboard",
+            "Community support"
+          ],
+          "ctaLabel": "Start for free"
+        },
+        {
+          "name": "Pro",
+          "price": "$29",
+          "period": "/month",
+          "description": "For growing teams ready to automate.",
+          "features": [
+            "Unlimited workspaces",
+            "Up to 20 team members",
+            "Automated workflows",
+            "Priority email support",
+            "Custom integrations"
+          ],
+          "ctaLabel": "Start free trial",
+          "badge": "Most popular",
+          "highlighted": true
+        },
+        {
+          "name": "Team",
+          "price": "$79",
+          "period": "/month",
+          "description": "For organizations that need control at scale.",
+          "features": [
+            "Everything in Pro",
+            "Unlimited team members",
+            "SSO and audit logs",
+            "Dedicated onboarding",
+            "99.9% uptime SLA"
+          ],
+          "ctaLabel": "Talk to sales"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Preguntas frecuentes",
+      "title": "Preguntas frecuentes",
+      "subtitle": "Todo lo que necesitas saber antes de comenzar.",
+      "items": [
+        {
+          "question": "Do I need a credit card to start?",
+          "answer": "No. The Free plan never requires a credit card, and Pro comes with a 14-day trial you can cancel anytime before billing starts."
+        },
+        {
+          "question": "Can I switch plans later?",
+          "answer": "Yes. You can upgrade, downgrade, or cancel directly from your account settings at any time, and changes apply immediately."
+        },
+        {
+          "question": "Does Launchly integrate with my existing tools?",
+          "answer": "Launchly connects natively with Stripe, Slack, and dozens of other popular tools, plus a public API for anything custom."
+        },
+        {
+          "question": "Is my data secure?",
+          "answer": "All data is encrypted in transit and at rest, and our infrastructure is built around SOC 2-ready controls and role-based access."
+        },
+        {
+          "question": "What kind of support is included?",
+          "answer": "Free includes community support, Pro adds priority email support, and Team includes a dedicated onboarding specialist."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Obtén acceso anticipado a lo que lanzaremos próximamente",
+      "subtitle": "Únete a la lista para actualizaciones de productos, nuevas plantillas y consejos de lanzamiento, entregados algunas veces al mes.",
+      "emailLabel": "Correo electrónico",
+      "emailPlaceholder": "you@company.com",
+      "submitLabel": "Obtener acceso anticipado",
+      "successMessage": "Ya estás en la lista. Revisa tu bandeja de entrada para confirmar.",
+      "invalidEmailMessage": "Por favor, ingresa una dirección de correo válida.",
+      "disclaimer": "No se requiere tarjeta de crédito. Cancela en cualquier momento."
+    }
+  }
+}

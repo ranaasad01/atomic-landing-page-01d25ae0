@@ -1,0 +1,69 @@
+{
+  "brand": {
+    "name": "Launchly",
+    "tagline": "Launch your SaaS faster, together.",
+    "logoUrl": null
+  },
+  "navLinks": [
+    {
+      "key": "home",
+      "href": "/"
+    },
+    {
+      "key": "features",
+      "href": "#features"
+    },
+    {
+      "key": "how_it_works",
+      "href": "#how-it-works"
+    },
+    {
+      "key": "pricing",
+      "href": "#pricing"
+    },
+    {
+      "key": "faq",
+      "href": "#faq"
+    }
+  ],
+  "primaryCta": {
+    "key": "primary",
+    "href": "#contact"
+  },
+  "footerColumns": [
+    {
+      "key": "product",
+      "links": [
+        { "key": "features", "href": "#features" },
+        { "key": "how_it_works", "href": "#how-it-works" },
+        { "key": "pricing", "href": "#pricing" }
+      ]
+    },
+    {
+      "key": "support",
+      "links": [
+        { "key": "faq", "href": "#faq" },
+        { "key": "contact", "href": "mailto:[email protected]" },
+        { "key": "status", "href": "#" }
+      ]
+    },
+    {
+      "key": "company",
+      "links": [
+        { "key": "stories", "href": "#testimonials" },
+        { "key": "about", "href": "#" },
+        { "key": "careers", "href": "#" }
+      ]
+    }
+  ],
+  "socialLinks": [
+    { "platform": "twitter", "href": "https://twitter.com" },
+    { "platform": "github", "href": "https://github.com" },
+    { "platform": "linkedin", "href": "https://linkedin.com" }
+  ],
+  "motion": {
+    "intensity": 5
+  },
+  "navbarVariant": "split",
+  "footerVariant": "columns"
+}
